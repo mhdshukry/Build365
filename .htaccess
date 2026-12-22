@@ -1,0 +1,8 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^demo/(?:api(?:/.*)?|sanctum/csrf-cookie|up)$ demo/api.php [END,QSA]
+RewriteRule ^(?:api(?:/.*)?|sanctum/csrf-cookie|up)$ api.php [END,QSA]
+RewriteRule ^(?:backend|src|scripts|node_modules|\.runtime|\.git|\.env[^/]*)(?:/|$) - [F,L,NC]
+<FilesMatch "^(?:composer\.(?:json|lock)|package(?:-lock)?\.json|compose\.yaml|tsconfig.*|vite\.config\..*)$">
+  Require all denied
+</FilesMatch>
