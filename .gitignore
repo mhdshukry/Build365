@@ -1,0 +1,8 @@
+node_modules/
+dist/
+demo/dist/
+*.tsbuildinfo
+.env
+.env.local
+.runtime/
+backend/.env
